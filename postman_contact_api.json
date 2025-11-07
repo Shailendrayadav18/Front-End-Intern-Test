@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "Contact API - EZ Labs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Submit Contact",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Shailendra Yadav\",\n  \"email\": \"shailendrakyadav1872002@gmail.com\",\n  \"phone\": \"9876543210\",\n  \"message\": \"Hello from Postman - testing contact API\"\n}"
+        },
+        "url": {
+          "raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+          "protocol": "https",
+          "host": [
+            "vernanbackend",
+            "ezlab",
+            "in"
+          ],
+          "path": [
+            "api",
+            "contact-us",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
